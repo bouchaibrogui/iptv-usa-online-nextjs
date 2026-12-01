@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 56" width="380" height="56" role="img" aria-label="IPTV USA Online logo">
+  <defs>
+    <linearGradient id="vgrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#5b21b6"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="48" height="48" rx="14" fill="url(#vgrad)"/>
+  <path d="M20 15 L38 28 L20 41 Z" fill="#ffa51f"/>
+  <text x="60" y="27" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" letter-spacing="1" fill="#1e1b4b">IPTV USA</text>
+  <text x="60" y="47" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="6" fill="#7c3aed">ONLINE</text>
+</svg>
